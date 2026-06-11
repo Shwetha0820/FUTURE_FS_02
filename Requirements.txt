@@ -1,0 +1,8 @@
+# Requirements
+
+- HTML
+- CSS
+- JavaScript
+- Browser (Chrome / Edge / Firefox)
+- Code Editor (VS Code recommended)
+- Git & GitHub account (for upload)
